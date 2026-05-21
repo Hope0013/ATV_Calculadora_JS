@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #121212;
+}
+
+.calculadora {
+    background: #2c2c2c;
+    padding: 20px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 32px;
+    padding: 20px;
+    text-align: right;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    min-height: 80px;
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.2);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Cores e Posicionamento Específico */
+.operador {
+    background: #ff9500;
+    color: white;
+}
+
+.numero {
+    background: #444;
+    color: white;
+}
+
+.util {
+    background: #999;
+    color: black;
+}
+
+/* O botão de resultado ocupa 2 linhas de altura (span 2) */
+.resultado {
+    background: #4CAF50;
+    color: white;
+    grid-row: span 2;
+    height: 100%;
+    /* Garante que preencha o espaço vertical */
+}
+
+/* Responsividade */
+@media(max-width: 400px) {
+    .calculadora {
+        width: 95%;
+    }
+
+    button {
+        height: 55px;
+    }
+}
